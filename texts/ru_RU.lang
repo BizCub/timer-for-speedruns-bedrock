@@ -1,0 +1,2 @@
+pack.name=Timer for Speedruns ${version}
+pack.description=Таймер считает время от входа в мир до возвращения через выходной портал Энда.
